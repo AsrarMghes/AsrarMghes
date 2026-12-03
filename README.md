@@ -31,13 +31,16 @@
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| WhatsApp Middleware | Multi-tenant WhatsApp messaging middleware | Go, MySQL, REST API |
-| Weather Wardrobe 2.0 | Smart weather-based outfit recommendation platform | React, Node.js, MySQL |
-| Restaurant Management System | Restaurant management application with reports and analytics | Java |
-| COVID-19 Application | Android application related to COVID-19 | Java, Android |
-| Image Processing | Image enhancement, filtering and noise reduction | MATLAB |
+
+| Project | Description | Technologies | Status |
+|---|---|---|---|
+| [BiteMe](https://github.com/AsrarMghes/BiteMe) | Restaurant management and food ordering system | Java, JavaFX, MySQL | Completed |
+| [Interactive Quiz System](https://github.com/AsrarMghes/interactive-quiz-system) | Interactive frontend quiz prototype | JavaScript, HTML, Tailwind CSS | Academic Prototype |
+| WhatsApp Middleware | Multi-tenant messaging middleware | Go, MySQL, REST API | In Progress |
+| Weather Wardrobe 2.0 | Smart weather-based outfit recommendations | React, Node.js, MySQL | In Progress |
+| Image Processing | Image enhancement and noise reduction | MATLAB | In Progress |
+| Diabetes Data Analysis | Healthcare data analysis | Python | In Progress |
+
 
 ## 📚 Currently Learning
 
